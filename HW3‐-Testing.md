@@ -27,7 +27,7 @@ Let k = 3, List = {2,4,6}
 The programs initializes average = 0. Then calculates the min between k and the length of the list, since both are equal, n = k = list.length => n = 3. Since n > 0, we iterate the first three elements, sum them, and then divide the total sum from the loop to return the average. (2 + 4 + 6) = 12 => 12 / 3 = 4. Expected Outcome : 4 
 
 ### 3.  Identify and specify the partitions and generate partition test cases.
-The partitions for the program will be generated from the line : int n = Math.min(k, list.length);. This statement will determine how many elements from the given array list will be considered in the average calculation. 
+The partitions for the program will be generated from the line : int n = Math.min(k, list.length);. This statement will determine how many elements from the given array list will be considered in the average calculation. <br>
 Partitions for integer k:
 Case 1: k < 0, invalid since it will be out-of-bounds read, if k < list.length. This results an average of 0.
 

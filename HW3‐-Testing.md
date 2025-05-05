@@ -28,6 +28,7 @@ The programs initializes average = 0. Then calculates the min between k and the 
 
 ### c. (10 pts) Identify and specify the partitions and generate partition test cases.
 The partitions for the program will be generated from the line : int n = Math.min(k, list.length);. This statement will determine how many elements from the given array list will be considered in the average calculation. <br>
+
 Partitions for integer k: <br>
 Case 1: k < 0, invalid since it will be out-of-bounds read, if k < list.length. This results an average of 0.
 
@@ -39,3 +40,11 @@ When given a k value greater than 0 and less than or equal to the length of the 
 
 Case 4: k > list.length
 Since k will be always greater than the length of the list, the minimum value will be the length of the array list. Therefore, to calculate the average, we sum all the elements in the array, and divide by the amount of elements to return the average.
+
+Partitions for the list length:
+
+Case 1: List Length = 0
+Here, given that k is not negative, the minimum n value will always be the list length of 0. The program sets the average to 0, skips the loop, and returns the average of 0.
+
+Case 2: List Length > 0
+Here the program may be able to process all elements of the array to the average depending on the value of k. If k > list.length, then the average will be of all the elements, otherwise if k < list.length, then we find the average up to k.

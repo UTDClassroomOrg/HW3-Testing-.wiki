@@ -28,7 +28,7 @@ The programs initializes average = 0. Then calculates the min between k and the 
 
 ### 3.  Identify and specify the partitions and generate partition test cases.
 The partitions for the program will be generated from the line : int n = Math.min(k, list.length);. This statement will determine how many elements from the given array list will be considered in the average calculation. <br>
-Partitions for integer k:
+Partitions for integer k: <br>
 Case 1: k < 0, invalid since it will be out-of-bounds read, if k < list.length. This results an average of 0.
 
 Case 2: k = 0. 

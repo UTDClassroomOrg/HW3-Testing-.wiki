@@ -51,6 +51,6 @@ Here the program may be able to process all elements of the array to the average
 
 ### d. (10 pts) Generate boundary value test cases.
 
-| Boundary Value Analysis|
+| Boundary Value Analysis|||
 |-------|--------|--------|
 |Invalid| Valid | Invalid| 

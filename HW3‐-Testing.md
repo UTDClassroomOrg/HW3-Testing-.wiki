@@ -59,11 +59,11 @@ Possible size of the array list
 | Invalid (min - 1)  | -1                | Below minimum  (Size cannot be less than 0)     |
 | Valid (min >=0)   | 0, 1, 2, 3         | Acceptable values (Size of list is >= 0)   |
 
-Possible Values for `k` (assuming list length = 3)
+Possible Values for k (assuming list length = 5)
 
 | Category             | Test Inputs     | Description                                             |
 |----------------------|------------------|---------------------------------------------------------|
 | Invalid (min - 1)    | -1               | Below minimum (negative index, treated as 0 elements)   |
-| Valid (min to max)   | 0, 1, 2, 3        | Acceptable values (uses `k` elements ≤ list length)     |
-| Invalid (max + 1)    | 4                | Above maximum (uses full list via `min(k, list.length)`) |
+| Valid (min to max)   | 0, 1, 2, 3        | Acceptable values (uses k elements <= list length)     |
+| Invalid (max + 1)    | 6                | Above maximum, program will use the size of the array as the minimum n value for loop iteration |
 

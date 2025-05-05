@@ -52,10 +52,10 @@ Here the program may be able to process all elements of the array to the average
 ### d. (10 pts) Generate boundary value test cases.
 
 ### Boundary Value Analysis
-Possible size of the array list
 
+Possible size of the array list
 | Category | Test Inputs        | Description         |
 |----------|--------------------|---------------------|
-| Invalid (min -1)  | -1                 | Below minimum       |
-| Valid (min >=0)   | 0, 1, 2, 3         | Acceptable values   |
+| Invalid (min - 1)  | -1                | Below minimum  (Size cannot be less than 0)     |
+| Valid (min >=0)   | 0, 1, 2, 3         | Acceptable values (Size of list is >= 0)   |
 

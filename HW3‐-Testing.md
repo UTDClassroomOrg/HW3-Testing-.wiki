@@ -5,3 +5,23 @@
 The following code will be of a class named Average that contains a method named average. This function will take two parameters, an integer named k, which is the number of elements to average, and an integer array list. This method will initialize the average to 0, and calculate n, which is the minimum between k and the length of the array list. Using the minimum value will ensures that the program does not attempt to read out of bounds elements in the array. Then the program checks if the value of n is > 0, if its not, it will return the average of 0. Otherwise, it loops through the n elements of the array and sums them up. After the loop it calculates the average by dividing by the amount of n elements and returning the average up to n.
 
 ### b. (10 pts) Generate functional test case based on functional description.
+Case 1: Empty List
+Let k = 1, List = {}
+The program will initialize average to 0. Then it will calculate the minimum between k and the list length and store it to n. Since the list has a length of 0, n = 0. The we check if n > 0, since n is not > 0, we return the average of 0. Expected Outcome : 0.
+
+Case 2: K is less than List Length
+Let K = 2, List = {1,2,3}
+The program initializes the average to 0. It calculates the min between k and the length of the list. In this case, n = k = 2. We check the if conditional, since n > 0, we iterate the loop n times or 2 array iterations. We sum the first two elements and divide by n: 3 / 2 = 1 due to integer division. Expected Outcome : 1.
+
+Case 3: K is greater than list length
+Let K = 3, List = {1}
+The program sets average to 0. It calculates and stores the minimum between k and the list length to integer n, in this case the minimum is the length of the list. n = 1. Since n > 1, it will iterate the loop n times, and sum the elements. The it will divide by n. 1 / 1 = 1. Expected Outcome: 1
+
+Case 4: K = 0
+Let k = 0, List = {1,2,3,4}
+The programs sets average to 0. It stores the minimum between k and the length of the list to int n. Since k is the minimum, n = 0. Since n is not greater than 0, it will return the average of 0.
+Expected Outcome : 0.
+
+Case 5: K = List Length
+Let k = 3, List = {2,4,6}
+The programs initializes average = 0. Then calculates the min between k and the length of the list, since both are equal, n = k = list.length => n = 3. Since n > 0, we iterate the first three elements, sum them, and then divide the total sum from the loop to return the average. (2 + 4 + 6) = 12 => 12 / 3 = 4. Expected Outcome : 4 

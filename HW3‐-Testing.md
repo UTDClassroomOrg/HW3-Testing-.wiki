@@ -48,3 +48,6 @@ Here, given that k is not negative, the minimum n value will always be the list 
 
 Case 2: List Length > 0
 Here the program may be able to process all elements of the array to the average depending on the value of k. If k > list.length, then the average will be of all the elements, otherwise if k < list.length, then we find the average up to k.
+
+### d. (10 pts) Generate boundary value test cases.
+

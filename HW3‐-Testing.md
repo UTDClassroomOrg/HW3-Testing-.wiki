@@ -36,5 +36,6 @@ The program will first initialize the average to 0. Since k <= list.length, the 
 
 Case 3: 0 < k <= list.length
 When given a k value greater than 0 and less than or equal to the length of the list, the program will sum the values of the array list up to integer k. Then it will divide by k elements to return the average up to k. <br>
+
 Case 4: k > list.length
 Since k will be always greater than the length of the list, the minimum value will be the length of the array list. Therefore, to calculate the average, we sum all the elements in the array, and divide by the amount of elements to return the average.

@@ -84,4 +84,8 @@ The failures come from the test cases: testKLessThanLength, testKGreaterThanLeng
 To fix the failures, we modify the average method to properly begin reading from the first index of the array list. After modification we pass all test cases.
 <img width="1470" alt="Screenshot 2025-05-05 at 8 25 58 PM" src="https://github.com/user-attachments/assets/38a63494-d260-4bd4-8aa4-8845e94c3a86" />
 
+### g. (25 pts) Measure the code coverage using a code coverage tools such as EclEmma. Your test case must achieve 100% branch coverage.
 
+<img width="1470" alt="Screenshot 2025-05-05 at 10 23 30 PM" src="https://github.com/user-attachments/assets/569feaa7-f010-4ecc-bf21-0a3138158c87" />
+
+<img width="1470" alt="Screenshot 2025-05-05 at 10 24 24 PM" src="https://github.com/user-attachments/assets/7ed6cf53-3321-49ee-a41e-8d1626b06375" />

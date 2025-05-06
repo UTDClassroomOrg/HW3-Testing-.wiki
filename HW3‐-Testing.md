@@ -79,3 +79,9 @@ Files are found in repository. Files named Average.java, AverageTest.java
 Modifying the Average method by starting the for loop at i = 1, instead of i = 0, results in 3 failures as seen below.
 <img width="1470" alt="Screenshot 2025-05-05 at 8 17 44 PM" src="https://github.com/user-attachments/assets/6077cbc0-98fe-4b44-b1e2-483c93e2bedb" />
 
+The failures come from the test cases: testKLessThanLength, testKGreaterThanLength, testKEqualToLength, since the program skips the first element of the array, causing incorrect output.
+
+To fix the failures, we modify the average method to properly begin reading from the first index of the array list. After modification we pass all test cases.
+<img width="1470" alt="Screenshot 2025-05-05 at 8 25 58 PM" src="https://github.com/user-attachments/assets/38a63494-d260-4bd4-8aa4-8845e94c3a86" />
+
+

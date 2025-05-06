@@ -73,3 +73,9 @@ Files are found in repository. Files named Average.java, AverageTest.java
 <img width="589" alt="Screenshot 2025-05-05 at 7 53 53 PM" src="https://github.com/user-attachments/assets/44cb87d0-58f1-4821-8121-a28e60b035ab" />
 
 <img width="728" alt="Screenshot 2025-05-05 at 7 54 16 PM" src="https://github.com/user-attachments/assets/f6cc498b-218f-4d5d-826b-8cd6df3bad04" />
+
+### f. (25 pts) Compile and run the test cases. Record any failures and errors that are reported. Analyze and briefly explain why each of the failures and errors occurs and how you fix them. Correct all the failures and errors until the CUT (Component Under Test) passes all the test cases.
+
+Modifying the Average method by starting the for loop at i = 1, instead of i = 0, results in 3 failures as seen below.
+<img width="1470" alt="Screenshot 2025-05-05 at 8 17 44 PM" src="https://github.com/user-attachments/assets/6077cbc0-98fe-4b44-b1e2-483c93e2bedb" />
+

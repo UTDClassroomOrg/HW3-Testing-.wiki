@@ -67,3 +67,7 @@ Possible Values for k (assuming list length = 5)
 | Valid (min to max)   | 0, 1, 2, 3        | Acceptable values (uses k elements <= list length)     |
 | Invalid (max + 1)    | 6                | Above maximum, program will use the size of the array as the minimum n value for loop iteration |
 
+### e.(10 pts) Implement the average function in a class Average and generate test cases using Junit. (Please also submit this part of the assignment in your individual GitHub classroom code)
+<img width="589" alt="Screenshot 2025-05-05 at 7 53 53 PM" src="https://github.com/user-attachments/assets/44cb87d0-58f1-4821-8121-a28e60b035ab" />
+
+<img width="728" alt="Screenshot 2025-05-05 at 7 54 16 PM" src="https://github.com/user-attachments/assets/f6cc498b-218f-4d5d-826b-8cd6df3bad04" />
